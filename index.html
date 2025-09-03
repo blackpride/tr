@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <div class="conteiner">
+        <h2>Ficha de Triagem Hospitalar</h2>
+        <form action="cadastrar.php" METHOD = "POST">
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label for="">nome:</label>
+            <input type="text"name="nome" required>
+
+            <label for="">idade:</label>
+            <input type="number"name="idade"required>
+
+            <label for="">sexo:</label>
+            <select name="sexo" id="">
+                <option value="Masculino">Masculino</
+                    option>
+                    <option value="Feminino">Feminino</
+                        option>
+                        <option value="Outro">Outro</option>
+            </select>
+
+            <label for="">data de nascimento:</label>:</label>
+            <input type="date"name="data_nascimento">
+
+            <label for="">Cpf:</label>
+            <input type="text"name="cpf"required>
+
+            <label for="">Telefone:</label>
+            <input type="text"name="telefone"required>
+
+            <label for="">Endereco:</label>
+            <input type="text"name="endereco">
+          
+            <fieldset>
+                <legend>informaçoes medicas</legend>
+
+                <label for="">sintomas:</label>
+            <input type="text"name="sintomas">
+
+            <label for="">alergia:</label>
+            <input type="text"name="alergia">
+
+
+
+            <label for="">inicio dos sintomas:</label>
+            <input type="date"name="inicio_sintomas">
+
+            <label for="">doenças pré-existentes:</label>
+            <input type="text"name="doenca_preexistente">
+
+            <label for="">uso de medicamentos:</label>
+            <input type="text"name="uso_medicamentos">
+
+            <fieldset>
+                <legend>Dados Vitais</legend>
+
+                <label for="">pressao_arterial:</label>
+            <input type="text"name="pressaopaciente"required>
+
+            <label for="">temperatura(°C):</label>
+            <input type="text"name="temperatura">
+            
+            <label for="">frequencia cardiaca:</label>
+            <input type="text"name="frequencia_cardiaca">
+
+            <label for="">saturaçao de 0<sub>²</sub></label>
+            <input type="text"name="saturacao">
+
+            <fieldset>
+                <legend>Observações</legend>
+
+                <label for=""></label>:</label>
+            <input type="text"name="observacoes">
+
+
+            </fieldset>
+
+
+
+
+        
+
+    <input type="submit" value="cadastrar">
+    </form>
+    </div>
+</body>
+</html>
